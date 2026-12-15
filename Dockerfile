@@ -1,4 +1,4 @@
-FROM archlinux@sha256:7ce4d7b3fadf988721f261c0905557907eaa30f6edc3ada279b0515cdfe567bc as build
+FROM archlinux@sha256:41533ff3bb032b592d715e3b9cb77853bb2135778af096eb618cec6e80eac08c as build
 
 RUN pacman -Syu --noconfirm perl wget
 
